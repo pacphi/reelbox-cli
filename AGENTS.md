@@ -1,7 +1,3 @@
-<!-- Repo-specific guidance for Codex. Machine-wide reference: ~/.codex/AGENTS.md
-     (ambidextrous dual-host bridge, when enabled) and ~/.claude/CLAUDE.md (ruflo
-     CLI/MCP/hooks/agent-routing reference, shared across hosts on this machine). -->
-
 # reelbox-cli
 
 Turn saved Facebook/Instagram Reels and YouTube Shorts (official Meta DYI /
@@ -59,4 +55,16 @@ pipeline diagram.
 
 `<type>(<scope>): <description>` — types: `feat`, `fix`, `docs`, `style`,
 `refactor`, `perf`, `test`, `chore`. No `Co-Authored-By` trailer unless the
-repo explicitly configures and authorizes it (see `~/.claude/CLAUDE.md`).
+repo explicitly configures and authorizes it.
+
+## Project-local tool usage
+
+- Use the active host's supported tools and project configuration; do not infer
+  runtime health, provider identity, or authorization from an instruction file.
+- Discover AQE/Ruflo tools when needed and use bounded commands. Preserve project
+  state, databases, patterns, and evidence; deletion needs explicit approval and backup.
+- Report actual checks and their limitations; do not invent tests, coverage or results.
+- Keep credentials out of source. Respect configured providers and spending limits.
+- Commits, pushes, publishing and destructive cleanup require explicit user approval.
+- Keep shared instructions in this file and CLAUDE.md as exactly `@AGENTS.md`.
+  Do not regenerate machine-wide guidance or depend on user-level instruction files.

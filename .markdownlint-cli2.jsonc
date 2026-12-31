@@ -1,5 +1,5 @@
 {
-  "globs": ["README.md", "CLAUDE.md", "AGENTS.md", "CONTRIBUTING.md", "docs/**/*.md"],
+  "globs": ["README.md", "AGENTS.md", "CONTRIBUTING.md", "docs/**/*.md"],
   "ignores": ["node_modules", ".claude", ".agentic-qe", ".agents", ".claude-flow"],
   "config": {
     "default": true,
